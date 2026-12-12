@@ -59,3 +59,9 @@ After an unexpected power loss, remount the card in the logger before importing 
 ## Development
 
 See the [contributor guide](CONTRIBUTING.md) for builds, USB flashing, screenshots and releases. Use the [hardware checklist](docs/testing.md) to verify a build on the Cardputer ADV.
+
+## License
+
+This project is free software. You can redistribute it and modify it under the terms of the [GNU General Public License](LICENSE.md) as published by the Free Software Foundation, either version 3 or, at your option, any later version (`GPL-3.0-or-later`).
+
+This software is provided without warranty. See [LICENSE.md](LICENSE.md) for details.

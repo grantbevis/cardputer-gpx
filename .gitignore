@@ -1,0 +1,8 @@
+.idea/
+.pio/
+.platformio/
+.venv/
+.apt/
+.verification/
+dist/
+__pycache__/
